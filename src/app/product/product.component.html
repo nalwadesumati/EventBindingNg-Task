@@ -1,0 +1,114 @@
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-6">
+            <p class="test text-center bg-warning">
+                This is product
+                <strong>{{ product_name }}</strong>
+                with ID
+                <strong>{{ product_id }}</strong>
+            </p>
+        </div>
+    </div>
+    <div [innerHTML]="demoHtml"></div>
+    <div [innerHTML]="demoproductHtml"></div>
+    <div [innerHTML]="demoHtml2"></div>
+
+    <div class="form-group">
+        <input [value]="product_name" class="form-control" type="text">
+    </div>
+</div>
+
+<div class="container my-5">
+    <div class="row g-4">
+
+
+        <div class="col-md-6 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-primary">Add Product</h5>
+                    <input #product type="text" class="form-control mb-3" placeholder="Enter product name">
+                    <button class="btn btn-primary w-100" (click)="onSearch(product)">Add Product</button>
+                    <p *ngIf="searchValue" class="alert alert-info mt-3 mb-0">
+                        Product: {{ searchValue }}
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col-md-6  mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-danger">Search Skill</h5>
+                    <input #skills type="text" class="form-control mb-3" placeholder="Enter skill">
+                    <button class="btn btn-danger w-100" (click)="onSearchSkill(skills)">Search Skill</button>
+                    <p *ngIf="skillValue" class="alert alert-danger mt-3 mb-0">
+                        Skill: {{ skillValue }}
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6  mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-success">Search Email</h5>
+                    <input #email type="email" class="form-control mb-3" placeholder="Enter email">
+                    <button class="btn btn-success w-100" (click)="onSearchEmail(email)">Search Email</button>
+                    <p *ngIf="emailValue" class="alert alert-success mt-3 mb-0">
+                        Email: {{ emailValue }}
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col-md-6  mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-secondary">Search Username</h5>
+                    <input #username type="text" class="form-control mb-3" placeholder="Enter username">
+                    <button class="btn btn-secondary w-100" (click)="onSearchUsername(username)">Search
+                        Username</button>
+                    <p *ngIf="usernameValue" class="alert alert-secondary mt-3 mb-0">
+                        Username: {{ usernameValue }}
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6  mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-warning">Search Phone</h5>
+                    <input #phone type="text" class="form-control mb-3" placeholder="Enter phone number">
+                    <button class="btn btn-warning w-100" (click)="onSearchPhone(phone)">Search Phone</button>
+                    <p *ngIf="phoneValue" class="alert alert-warning mt-3 mb-0">
+                        Phone: {{ phoneValue }}
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col-md-6  mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-dark">Search City</h5>
+                    <input #city type="text" class="form-control mb-3" placeholder="Enter city">
+                    <button class="btn btn-dark w-100" (click)="onSearchCity(city)">Search City</button>
+                    <p *ngIf="cityValue" class="alert alert-dark mt-3 mb-0">
+                        City: {{ cityValue }}
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+
+
+
+<!-- <img class="img-fluid" [src]="imageSrc" alt="image"> -->
